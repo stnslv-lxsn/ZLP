@@ -1,0 +1,44 @@
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.deps.json
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.dll
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.pdb
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfoInputs.cache
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfo.cs
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.csproj.CoreCompileInputs.cache
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.dll
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\refint\ZLP.dll
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.pdb
+C:\Users\iku\Desktop\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ref\ZLP.dll
+E:\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.deps.json
+E:\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.dll
+E:\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.pdb
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.GeneratedMSBuildEditorConfig.editorconfig
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfoInputs.cache
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfo.cs
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.csproj.CoreCompileInputs.cache
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.dll
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\refint\ZLP.dll
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.pdb
+E:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ref\ZLP.dll
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.GeneratedMSBuildEditorConfig.editorconfig
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfoInputs.cache
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfo.cs
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.csproj.CoreCompileInputs.cache
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.dll
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\refint\ZLP.dll
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.pdb
+F:\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.deps.json
+F:\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.dll
+F:\4 курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.pdb
+F:\4 курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ref\ZLP.dll
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.deps.json
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.dll
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\bin\Debug\net8.0\ZLP.pdb
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfoInputs.cache
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.AssemblyInfo.cs
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.csproj.CoreCompileInputs.cache
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.dll
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\refint\ZLP.dll
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ZLP.pdb
+C:\Users\stnslv\Documents\4курс\МатМод\ЗЛП\ZLP\obj\Debug\net8.0\ref\ZLP.dll
